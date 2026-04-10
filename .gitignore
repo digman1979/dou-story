@@ -1,0 +1,9 @@
+# Track only dou-story
+*
+!.gitignore
+!stories/
+!stories/dou-story/
+stories/*
+!stories/dou-story/
+stories/dou-story/*
+!stories/dou-story/**
